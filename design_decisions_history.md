@@ -188,3 +188,27 @@ no guest configuration task changed. Temporary private keys were removed.
 These results establish the scoped command-line functionality. AAP end-to-end
 acceptance, formal review and snapshot restoration remain unperformed. The
 owner's hold on creating Job Templates remains in force.
+
+## Select the project label — 2026-12-13 10:38:52 CET
+
+The user explicitly selected **`rhel_cac`** while standardizing the AAP project
+inventory, then requested that each project keep its own documentation. The
+approved label-bearing object scope is job templates, workflow job templates,
+inventories and schedules; SCM Project objects themselves do not expose Controller
+label associations. The name follows the selected lowercase/underscore convention
+and replaces the earlier unselected project-label proposal wherever applicable. No
+existing project-owned Controller label definition was found in the inspected
+source.
+
+This naming change preserves the owner's No-JT boundary, encrypted-input ownership
+and separate formal AAP acceptance requirement.
+
+The current implementation and its command-line verification remain as documented
+below. AAP Job Template creation remains on hold; this label decision does not
+resume it.
+
+Outcome: README and this history record the selected name and actual scope. This
+is documentation only, with no executable/configuration implementation commit,
+version change, live AAP write, deployment or new test claim. The exact
+user-message time is unavailable; the heading records documentation time. Existing
+holds and pending decisions remain.

@@ -4,6 +4,22 @@ Configure an already-running **RHEL 9/x86_64** host with Ansible and encrypted
 CaC. OS installation and application stacks are outside scope. RHEL 10 is later
 work; RHEL 8 remains optional funded scope.
 
+## AAP project label
+
+The user-selected Controller project label is **`rhel_cac`** (decision recorded on
+2026-12-13 CET). Use it on this project's owned job templates, workflow job
+templates, inventories and schedules when those objects exist. SCM Project objects
+themselves do not support these labels.
+
+The current implementation and its command-line verification remain as documented
+below. AAP Job Template creation remains on hold; this label decision does not
+resume it.
+
+This documentation selects the name only: it creates no AAP objects, does not
+deploy this project and does not claim that a live label has been applied. See
+[the decision history](design_decisions_history.md) for the scope and retained
+limitations.
+
 ## Status and release order
 
 Version: **0.1.0**. The first slice implements root hashes,
