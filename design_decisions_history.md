@@ -1,5 +1,12 @@
 # Design decisions history
 
+## Keep the retention TODO brief — 2026-12-13 CET
+
+The user requested high-level TODO summaries only. Condense the transferred
+retention decision while preserving encryption, existing captures, no-replace
+behavior and the need for a policy before deletion. No policy is selected.
+
+
 ## Publish the deferred retention documentation — 2026-12-13 14:30:48 CET
 
 Documentation implementation `614042f6e57acf968827df8387dcb941f1de1dd6`
