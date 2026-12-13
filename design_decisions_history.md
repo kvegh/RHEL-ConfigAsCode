@@ -1,5 +1,26 @@
 # Design decisions history
 
+## Preserve the deferred capture-retention decision — 2026-12-13 14:27 CET
+
+The user requested moving deferred TODO work from the tracker into each owning
+repository before closing its backlog record. Add the separate optional
+capture-history decision (`bead-wd-778i`) to TODO.md and link it from README.
+Agent-estimated necessity: 5/10; the explicit backlog-transfer request applies
+even though this optional item is below the standing repository-information
+threshold. The estimate does not select a retention policy.
+
+Keep the existing atomic new-capture/no-replacement behavior. The owner has not
+selected capture count, naming, history limits, automatic deletion or cleanup.
+Comparison reporting remains a separate feature. No encryption/credential,
+schema, scanner, host, default configuration or Job Template hold changes here;
+no implementation or operational action is started. Version remains 0.1.0.
+
+Prepared from published main `053fe986ae029553c7d7777c89b4a3e4760a26c4` in an
+isolated SSH clone with the original checkout untouched. Documentation checks,
+commit and verified publication are recorded by the coordinating delivery after
+they occur; this entry does not claim those outcomes in advance.
+
+
 ## 2026-11-09 — Start RHEL-ConfigAsCode
 
 The owner selected this repository name and public visibility. Reusable RHEL

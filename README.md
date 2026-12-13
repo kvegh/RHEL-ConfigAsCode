@@ -289,4 +289,4 @@ access. Do not borrow another project's checkout or embed workstation paths.
 This repo does not create AAP objects or launch jobs. Normal AAP end-to-end
 execution remains required before platform acceptance can be claimed.
 
-[TLDR](TLDR.md) · [Decision history](design_decisions_history.md)
+[TLDR](TLDR.md) · [Deferred work](TODO.md) · [Decision history](design_decisions_history.md)
