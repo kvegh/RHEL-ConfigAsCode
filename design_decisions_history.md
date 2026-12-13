@@ -5,6 +5,8 @@
 The user requested high-level TODO summaries only. Condense the transferred
 retention decision while preserving encryption, existing captures, no-replace
 behavior and the need for a policy before deletion. No policy is selected.
+Documentation `2cacfe28c81a6d5f451a07b76e2f3db98ec1e756` was independently
+verified on remote main by 2026-12-13 14:42:47 CET.
 
 
 ## Publish the deferred retention documentation — 2026-12-13 14:30:48 CET
