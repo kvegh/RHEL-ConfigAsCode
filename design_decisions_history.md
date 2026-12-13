@@ -1,5 +1,23 @@
 # Design decisions history
 
+## Publish the deferred retention documentation — 2026-12-13 14:30:48 CET
+
+Documentation implementation `614042f6e57acf968827df8387dcb941f1de1dd6`
+adds TODO.md and updates only README.md and this history for `bead-wd-778i`.
+Scoped file/diff review, whitespace checks and checks for the TODO link,
+historical task identity and necessity estimate passed. This preserves a future
+decision; it does not select or implement retention, alter protected inputs,
+change release version0.1.0 or perform host/capture/cleanup operations.
+
+A normal fast-forward SSH push to the existing origin/main succeeded. A fresh,
+independent remote branch lookup returned
+`614042f6e57acf968827df8387dcb941f1de1dd6` for `refs/heads/main`, collected
+by 2026-12-13 14:30:48 CET. This verifies publication of the implementation;
+it supersedes that step's earlier prepared-only status below. Existing schema,
+comparison and Job Template holds remain unchanged; no operational acceptance
+is claimed.
+
+
 ## Preserve the deferred capture-retention decision — 2026-12-13 14:27 CET
 
 The user requested moving deferred TODO work from the tracker into each owning
